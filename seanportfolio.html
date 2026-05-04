@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sean Lao Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="site-wrapper">
+        <aside class="sidebar-container">
+            <div class="logo-wrapper">
+                <img src="portfoliopic/myportfoliologo.png" alt="Logo" class="sidebar-logo">
+            </div>
+
+            <nav class="nav-container">
+                <div class="nav-group">
+                    <a href="seanportfolio.html" class="nav-pill">Home</a>
+                    <a href="abtme.html" class="nav-pill">About</a>
+                </div>
+                
+                <div class="nav-group">
+                    <a href="seantography.html" class="nav-pill">Photography</a>
+                    <a href="myart.html" class="nav-pill">Art</a>
+                    <a href="business.html" class="nav-pill">Business</a>
+                    <a href="scrapbook.html" class="nav-pill">Scrapbooking</a>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="content-area">
+            <div class="slideshow-wrapper">
+                <button class="side-arrow left-arrow" onclick="moveSlide(-1)">&#10094;</button>
+                <button class="side-arrow right-arrow" onclick="moveSlide(1)">&#10095;</button>
+
+                <div class="image-container">
+                    <img src="portfoliopic/portfoliomain.png" class="slide fade" alt="Portfolio 1">
+                    <img src="portfoliopic/portfoliopic2.png" class="slide fade hidden" alt="Portfolio 2">
+                </div>
+
+                <div class="dot-container">
+                    <span class="dot active" onclick="setSlide(0)"></span>
+                    <span class="dot" onclick="setSlide(1)"></span>
+                </div>
+            </div>
+
+            <div class="app-grid">
+                <a href="seantography.html" class="app-item">
+                    <img src="appicons/seantographyapp.png" alt="Photography Logo">
+                    <span class="app-label">Photography</span>
+                </a>
+                <a href="myart.html" class="app-item offset-down">
+                    <img src="appicons/myartpic.png.png" alt="Art Logo">
+                    <span class="app-label">Art</span>
+                </a>
+                <a href="business.html" class="app-item">
+                    <img src="appicons/aboutmepic.png" alt="Business Logo">
+                    <span class="app-label">Business</span>
+                </a>
+                <a href="scrapbook.html" class="app-item offset-up">
+                    <img src="appicons/scrapbookapp.png" alt="Scrapbook Logo">
+                    <span class="app-label">Scrapbooking</span>
+                </a>
+            </div>
+
+            <section class="glimpses-section">
+                <h2 class="glimpses-title">my glimpses</h2>
+                
+                <div class="scrapbook-row">
+                    <div class="video-spread">
+                        <div class="tape tape-top"></div>
+                        <video class="scrapbook-video" controls autoplay muted loop>
+                            <source src="portfoliopic/villamayorvlog.mp4" type="video/mp4">
+                        </video>
+                        <p class="video-caption">Birthday Celebration Vlog</p>
+                    </div>
+
+                    <div class="collage-side">
+                        <div class="collage-grid">
+                            <div class="polaroid">
+                                <img src="portfoliopic/poladroidpic2.png" alt="Snap 1">
+                            </div>
+                            <div class="polaroid rotate-left">
+                                <img src="portfoliopic/poalroidpic1.png" alt="Snap 2">
+                            </div>
+                        </div>
+                        <div class="collage-caption">
+                            <p>bits and pieces of my creative process—archiving every sketch and snap as I grow. stay tuned for more updates! ♡</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="art-showcase-title">art showcase</h2>
+
+                <div class="landscape-feature">
+                    <div class="tape tape-corner-l"></div>
+                    <div class="tape tape-corner-r"></div>
+                    <img src="portfoliopic/artcollage.png" alt="Art Showcase" class="big-landscape-img">
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="sticky-marquee">
+        <div class="marquee-content">
+            <img src="portfoliopic/pixelartbanner.png" alt="Pixel Art" class="marquee-pixel">
+            <span>FOR MORE LOOK THROUGH MY PAGE ♡ </span>
+            <img src="portfoliopic/pixelartbanner.png" alt="Pixel Art" class="marquee-pixel">
+            <span>FOR MORE LOOK THROUGH MY PAGE ♡ </span>
+            <img src="portfoliopic/pixelartbanner.png" alt="Pixel Art" class="marquee-pixel">
+            <span>FOR MORE LOOK THROUGH MY PAGE ♡ </span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrapbooking - Sean Lao</title>
+    <link rel="stylesheet" href="scrapbookstyle.css">
+</head>
+<body>
+    <div class="site-wrapper">
+        <aside class="sidebar">
+            <div class="logo-top">
+                <img src="logologo.png" alt="Star Logo" class="star-logo">
+            </div>
+            <nav class="nav-links">
+                <a href="seanportfolio.html" class="nav-item">Home</a>
+                <a href="abtme.html" class="nav-item">About</a>
+                <a href="seantography.html" class="nav-item">Photography</a>
+                <a href="myart.html" class="nav-item">Art</a>
+                <a href="business.html" class="nav-item">Business</a>
+                <a href="scrapbook.html" class="nav-item active">Scrapbooking</a>
+            </nav>
+        </aside>
+
+        <main class="scrapbook-vibe">
+            <header>
+                <h1 class="zine-title">SEAN'S SCRAPBOOKING</h1>
+                <div class="zine-subtitle">☆ arts & crafts ☆ scrapbooking ☆ paper crafts ☆</div>
+            </header>
+
+            <div class="journal-spread-wrapper">
+                <div class="portrait-video">
+                    <!-- Added autoplay and muted here -->
+                    <video autoplay muted loop playsinline class="scrapbook-video">
+                        <source src="scrapbookstuff/scrapbookvid.mp4" type="video/mp4">
+                    </video>
+                    <p class="video-label">Journal Tour</p>
+                </div>
+
+                <div class="right-column-stack">
+                    <div class="escapism-box">
+                        <h3>Quiet Expression</h3>
+                        <p>For me, scrapbooking is a form of <b>escapism</b>. It's a space where I don't have to find the right words to explain myself.</p>
+                        <p>Building these spreads allows me to express my love for my interests—purely through visuals and textures.</p>
+                        <p class="handwritten">- Sean</p>
+                    </div>
+
+                    <div class="photo-grid-six">
+                        <div class="grid-img-box"><img src="scrapbookstuff/pic1.png" alt="1"></div>
+                        <div class="grid-img-box"><img src="scrapbookstuff/pic2.png" alt="1"></div>
+                        <div class="grid-img-box"><img src="scrapbookstuff/pic3.png" alt="1"></div>
+                        <div class="grid-img-box"><img src="scrapbookstuff/pic4.png" alt="1"></div>
+                        <div class="grid-img-box"><img src="scrapbookstuff/pic5.png" alt="1"></div>
+                        <div class="grid-img-box"><img src="scrapbookstuff/pic6.png" alt="1"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bottom-divider-line"></div>
+            
+            <div class="bottom-gallery-row">
+                <div class="bottom-left-stack">
+                    <div class="photo-pair">
+                        <div class="grid-img-box work-photo"><img src="scrapbookstuff/pic7.png" alt="Work 1"></div>
+                        <div class="grid-img-box work-photo"><img src="scrapbookstuff/pic8.png" alt="Work 2"></div>
+                    </div>
+                    
+                    <div class="memo-box">
+                        <p>Every piece of work starts with an obsession. Whether it's a specific color palette or a vintage magazine clip, these elements come together to tell a story that words usually miss.</p>
+                        <p class="handwritten">creative process // 2026</p>
+                    </div>
+                </div>
+                <div class="bottom-video-box landscape">
+                    <!-- Added autoplay and muted here -->
+                    <video autoplay muted loop playsinline class="scrapbook-video">
+                        <source src="scrapbookstuff/newjeansvid.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+            <div class="music-player scrapbook-player">
+                <p>♫ ZEROBASEONE - FEEL THE POP</p>
+                <div class="controls">
+                    <audio id="bg-music" loop>
+                        <source src="scrapbookstuff/feelthepop.mp3" type="audio/mpeg">
+                    </audio>
+                    <button onclick="togglePlay()">PLAY / PAUSE</button>
+                    <button onclick="toggleMute()">MUTE</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        const music = document.getElementById('bg-music');
+        
+        function togglePlay() {
+            if (music.paused) {
+                music.play();
+            } else {
+                music.pause();
+            }
+        }
+        function toggleMute() {
+            music.muted = !music.muted;
+        }
+    </script>
+</body>
+</html>
